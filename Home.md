@@ -8,7 +8,7 @@
 
 * front-end, lots of warnings about atomic operations
 
-* on knl compute -- same behavior for manual and script -- both have warning about 'using cross tools not prefixed with host triplet'
+* on knl compute -- same behavior for manual and script -- both have warning about 'using cross tools not prefixed with host triplet' -- per README file this can be ignored
 
 * on haswell compute -- same behavior as knl -- was careful to swap out/in craype-haswell for craype-mic-knl manually for manual and also manually prior to running script with only the PrgEnv-intel swap with PrgEnv-gnu option
 
