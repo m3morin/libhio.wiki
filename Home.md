@@ -21,3 +21,5 @@
 ** have been able to recreate the "building" of a .tar file that appears to get posted on git -- from local repo, run "autoreconf --install" -- and then put desired files into a separate directory and create tarball -- note that some files are in local repo after running autoreconf command but do not get put in tarball (autogen.sh, autom4te.cache, buildall, .gitignore, README.datawarp, README.dev.procedures, .travis.yaml) and likewise -- in the tarball, but not in local or original repo that i can find is ylwrap;  have tested taking this tarball and then doing build of libhio and running set of tests -- all seems to work
 
 ** helpful command for datawarp (does not require module load of dws and proxies don't mess it up): scontrol show dwstat all
+
+** valid data root modules are "datawarp" and "posix"
