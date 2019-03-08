@@ -23,3 +23,5 @@
 ** helpful command for datawarp (does not require module load of dws and proxies don't mess it up): scontrol show dwstat all
 
 ** valid data root modules are "datawarp" and "posix"
+
+** hio_example.c is for the mpi version, while test01.c appears to be for the non-mpi version
